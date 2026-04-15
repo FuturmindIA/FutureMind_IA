@@ -8,3 +8,4 @@ Ne collecte aucune donnée personnelle des utilisateurs de TikTok.
 Utilise uniquement les jetons d'accès sécurisés fournis par TikTok pour publier du contenu.
 Ne stocke aucune information en dehors des identifiants techniques nécessaires à la publication.
 Ne partage et ne revend aucune donnée à des tiers.
+tiktok-developers-site-verification=RJ2n8tnqUITtPJKlNbaBjcL8zNprTjYP
